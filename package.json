@@ -1,0 +1,50 @@
+{
+  "name": "test-automation-practice",
+  "version": "1.0.0",
+  "description": "Test Automation Practice Application with Cypress, Playwright, Mocha, Appium, and API Testing",
+  "main": "dist/server.js",
+  "scripts": {
+    "start": "ts-node src/server.ts",
+    "build": "tsc",
+    "dev": "ts-node-dev --respawn src/server.ts",
+    "test": "mocha --require ts-node/register 'tests/mocha/**/*.test.ts'",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "playwright": "playwright test",
+    "api:test": "mocha --require ts-node/register 'tests/api/**/*.test.ts'",
+    "appium:start": "appium",
+    "appium:test": "mocha --require ts-node/register 'tests/appium/**/*.test.ts'"
+  },
+  "keywords": [
+    "test-automation",
+    "cypress",
+    "playwright",
+    "mocha",
+    "appium",
+    "api-testing",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@appium/appium": "^2.0.0",
+    "@playwright/test": "^1.40.0",
+    "@types/chai": "^4.3.9",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.10.0",
+    "chai": "^4.3.10",
+    "cypress": "^13.6.0",
+    "mocha": "^10.2.0",
+    "playwright": "^1.40.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "express": "^4.18.2",
+    "express-fileupload": "^1.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  }
+}

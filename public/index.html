@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CheckBox & Radio Button practice XPath</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- CheckBox & Radio Button Practice Section -->
+        <div class="practice-section">
+            <h2>CheckBox & Radio Button practice XPath</h2>
+            
+            <!-- Years of Experience -->
+            <fieldset class="form-group">
+                <legend>Years of experience in test automation</legend>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="experience_1" name="yearsOfExperience" value="1 year">
+                        <label for="experience_1">1 year</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="experience_2" name="yearsOfExperience" value="2 years">
+                        <label for="experience_2">2 years</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="experience_3" name="yearsOfExperience" value="3 years">
+                        <label for="experience_3">3 years</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="experience_4" name="yearsOfExperience" value="4 years">
+                        <label for="experience_4">4 years</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="experience_none" name="yearsOfExperience" value="None">
+                        <label for="experience_none">None</label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- Automation Tools -->
+            <fieldset class="form-group">
+                <legend>Which automation tools/frameworks do you use?</legend>
+                <div class="checkbox-group">
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="tool_selenium" name="automationTools" value="Selenium Webdriver">
+                        <label for="tool_selenium">Selenium Webdriver</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="tool_cucumber" name="automationTools" value="Cucumber">
+                        <label for="tool_cucumber">Cucumber</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="tool_testng" name="automationTools" value="TestNG">
+                        <label for="tool_testng">TestNG</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="tool_serenity" name="automationTools" value="Serenity BDD">
+                        <label for="tool_serenity">Serenity BDD</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="tool_mabl" name="automationTools" value="Mabl">
+                        <label for="tool_mabl">Mabl</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="tool_testim" name="automationTools" value="Testim">
+                        <label for="tool_testim">Testim</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="tool_none" name="automationTools" value="None">
+                        <label for="tool_none">None</label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <button id="submitFormBtn" class="btn submit-btn">Submit</button>
+            <div id="formMessage" class="message"></div>
+        </div>
+
+        <!-- File Input Practice Section -->
+        <div class="practice-section">
+            <h2>File input practice</h2>
+            
+            <div class="file-upload-group">
+                <label for="fileInput">Upload your file</label>
+                <div class="file-input-container">
+                    <input type="text" class="file-name-display" id="fileName" placeholder="Choose file" disabled>
+                    <button id="browseBtn" class="btn browse-btn">Browse</button>
+                    <input type="file" id="fileInput" style="display: none;">
+                </div>
+                <button id="uploadBtn" class="btn upload-btn">Upload</button>
+                <div id="uploadMessage" class="message"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

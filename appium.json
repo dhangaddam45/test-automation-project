@@ -1,0 +1,28 @@
+{
+  "host": "127.0.0.1",
+  "port": 4723,
+  "scheme": "http",
+  "basePath": "/",
+  "timeouts": {
+    "implicit": 5000,
+    "pageLoad": 10000,
+    "script": 10000
+  },
+  "capabilities": [
+    {
+      "platformName": "Android",
+      "automationName": "UiAutomator2",
+      "app": "/path/to/app.apk",
+      "deviceName": "Android Emulator",
+      "appPackage": "com.example.app",
+      "appActivity": ".MainActivity"
+    },
+    {
+      "platformName": "iOS",
+      "automationName": "XCUITest",
+      "app": "/path/to/app.ipa",
+      "deviceName": "iPhone Simulator",
+      "bundleId": "com.example.app"
+    }
+  ]
+}
